@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132" width="132" height="132" role="img" aria-label="Fix2Run">
+  <defs>
+    <clipPath id="f2r-round">
+      <rect width="132" height="132" rx="32" ry="32"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#f2r-round)">
+    <rect x="0" y="0" width="66" height="132" fill="#1D1D1F"/>
+    <rect x="66" y="0" width="66" height="132" fill="#FFFFFF"/>
+    <svg x="11" y="44" width="44" height="44" viewBox="0 0 48 48">
+      <path d="M8 4 V24 A16 16 0 0 0 40 24 V4" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" fill="none"/>
+    </svg>
+    <svg x="77" y="44" width="44" height="44" viewBox="0 0 48 48">
+      <path d="M8 44 V24 A16 16 0 0 1 40 24 V44" stroke="#1D1D1F" stroke-width="9" stroke-linecap="round" fill="none"/>
+    </svg>
+  </g>
+</svg>
